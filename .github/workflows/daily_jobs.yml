@@ -34,5 +34,5 @@ jobs:
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add README.md seen_jobs.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update Portland & Remote PM jobs" && git push)
+          git add README.md seen_jobs.json jobs.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update job listings" && git push)
