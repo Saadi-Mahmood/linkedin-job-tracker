@@ -126,7 +126,7 @@ def process_jobs_with_ai(raw_jobs):
         messages=[{"role": "user", "content": prompt}],
         temperature=0.1
     )
-    data = json.loads(response.choices.message.content)
+    data = json.loads(response.choices[0].message.content)
     return data.get("jobs", [])
 
 def update_files(new_structured_jobs):
