@@ -27,12 +27,12 @@ def save_json(filepath, data):
 
 def fetch_linkedin_jobs():
     # 1. Start the Apify Actor asynchronously
-    run_url = f"https://apify.com{ACTOR_ID}/runs?token={APIFY_TOKEN}"
+    run_url = f"https://://apify.com{ACTOR_ID}/runs?token={APIFY_TOKEN}"
     
     # Full LinkedIn search URLs (Past 24 hours: f_TPR=r86400, Remote: f_WT=2)
     search_urls = [
-        "https://linkedin.com",
-        "https://linkedin.com"
+        "https://://linkedin.com",
+        "https://://linkedin.com"
     ]
     payload = {"urls": search_urls, "count": 25}
 
@@ -48,7 +48,7 @@ def fetch_linkedin_jobs():
     print(f"Run started (ID: {run_id}). Waiting for completion...")
 
     # 2. Poll until the scraper finishes
-    status_url = f"https://apify.com{run_id}?token={APIFY_TOKEN}"
+    status_url = f"https://://apify.com{run_id}?token={APIFY_TOKEN}"
     for _ in range(36):
         time.sleep(5)
         status_res = requests.get(status_url).json()
@@ -62,7 +62,7 @@ def fetch_linkedin_jobs():
         raise TimeoutError("Apify run took longer than 3 minutes.")
 
     # 3. Fetch the results from the dataset
-    items_url = f"https://apify.com{dataset_id}/items?token={APIFY_TOKEN}"
+    items_url = f"https://://apify.com{dataset_id}/items?token={APIFY_TOKEN}"
     items_res = requests.get(items_url)
     
     if not items_res.text.strip():
