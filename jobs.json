@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "role": "SAP - IS-U Billing Manager - Consulting - Location OPEN",
+    "company": "EY",
+    "location": "Portland, OR",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "SAP consulting role with focus on billing systems.",
+    "url": null,
+    "date_added": "2026-11-29"
+  },
+  {
+    "role": "Anaplan Senior Manager",
+    "company": "Deloitte",
+    "location": "Portland, OR",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Lead Anaplan implementations and strategy.",
+    "url": null,
+    "date_added": "2026-11-29"
+  },
+  {
+    "role": "NPI Engineering Project Manager",
+    "company": "Tektronix",
+    "location": "Beaverton, OR",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Manage new product introduction engineering projects.",
+    "url": null,
+    "date_added": "2026-11-29"
+  },
+  {
+    "role": "SAP Program Manager- Senior Manager",
+    "company": "PwC",
+    "location": "Portland, OR",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Lead SAP program management initiatives.",
+    "url": null,
+    "date_added": "2026-11-29"
+  },
+  {
+    "role": "Senior Program Manager, Operational Workforce Planning",
+    "company": "Autodesk",
+    "location": "Portland, OR",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Focus on operational workforce planning strategies.",
+    "url": null,
+    "date_added": "2026-11-29"
+  },
+  {
+    "role": "SAP Program Manager- Director",
+    "company": "PwC",
+    "location": "Portland, OR",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Direct SAP program management efforts.",
+    "url": null,
+    "date_added": "2026-11-29"
+  },
+  {
+    "role": "GIS Program Manager 4",
+    "company": "Lam Research",
+    "location": "Tualatin, OR",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Manage GIS projects and programs.",
+    "url": null,
+    "date_added": "2026-11-29"
+  },
+  {
+    "role": "Program/Project Manager 2",
+    "company": "Lam Research",
+    "location": "Tualatin, OR",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Support program and project management activities.",
+    "url": null,
+    "date_added": "2026-11-29"
+  }
+]
