@@ -1,0 +1,38 @@
+name: Fetch LinkedIn Jobs
+
+on:
+  schedule:
+    # Runs every day at 15:00 UTC (8:00 AM PST)
+    - cron: '0 15 * * *'
+  workflow_dispatch: # Allows you to trigger it manually from the Actions tab
+
+permissions:
+  contents: write # Required so the action can commit changes back to the repo
+
+jobs:
+  run-agent:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests openai
+
+      - name: Run AI Job Agent
+        env:
+          APIFY_API_TOKEN: ${{ secrets.APIFY_API_TOKEN }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+        run: python agent.py
+
+      - name: Commit and push updated job list
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add README.md seen_jobs.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update Portland & Remote PM jobs" && git push)
