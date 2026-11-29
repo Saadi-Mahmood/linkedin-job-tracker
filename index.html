@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Program Manager Job Board</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; padding: 2rem; background: #f8fafc; color: #0f172a; }
+    .container { max-width: 1200px; margin: 0 auto; }
+    h1 { margin-bottom: 0.25rem; }
+    .subtitle { color: #64748b; margin-bottom: 1.5rem; }
+    .controls { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+    input, select { padding: 0.6rem 0.9rem; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 0.95rem; background: #fff; }
+    input { flex: 1; min-width: 240px; }
+    table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+    th, td { padding: 0.85rem 1rem; text-align: left; border-bottom: 1px solid #e2e8f0; font-size: 0.9rem; }
+    th { background: #f1f5f9; font-weight: 600; color: #334155; }
+    tr:hover { background: #f8fafc; }
+    .badge { padding: 0.25rem 0.55rem; border-radius: 999px; font-size: 0.78rem; font-weight: 600; white-space: nowrap; }
+    .sponsors { background: #dcfce7; color: #166534; }
+    .nosponsor { background: #fee2e2; color: #991b1b; }
+    .unknown { background: #f1f5f9; color: #475569; }
+    a.btn { display: inline-block; padding: 0.4rem 0.75rem; background: #2563eb; color: #fff; text-decoration: none; border-radius: 5px; font-weight: 500; font-size: 0.85rem; }
+    a.btn:hover { background: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Portland & Remote Program Manager Jobs</h1>
+    <p class="subtitle">Updated daily via AI Agent • Filter by keyword, work mode, or sponsorship</p>
+
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Search role, company, or tech stack (e.g., ERP, Semiconductor, Cloud)..." />
+      <select id="modeFilter">
+        <option value="ALL">All Work Modes</option>
+        <option value="Remote">Remote Only</option>
+        <option value="Portland">Portland (Hybrid/On-site)</option>
+      </select>
+      <select id="visaFilter">
+        <option value="ALL">All Visa Statuses</option>
+        <option value="ELIGIBLE">Hide "No Sponsorship"</option>
+        <option value="Sponsors Visa">Sponsors Visa Only</option>
+      </select>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Role</th>
+          <th>Company</th>
+          <th>Location</th>
+          <th>Mode</th>
+          <th>Visa Status</th>
+          <th>Focus & Tech Stack</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="jobsBody">
+        <tr><td colspan="8">Loading jobs...</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script>
+    let allJobs = [];
+
+    async function loadJobs() {
+      try {
+        const res = await fetch('jobs.json?v=' + Date.now());
+        allJobs = await res.json();
+        renderJobs();
+      } catch (e) {
+        document.getElementById('jobsBody').innerHTML = '<tr><td colspan="8">No jobs found yet. Run the GitHub Action to populate jobs.json!</td></tr>';
+      }
+    }
+
+    function renderJobs() {
+      const query = document.getElementById('searchInput').value.toLowerCase();
+      const mode = document.getElementById('modeFilter').value;
+      const visa = document.getElementById('visaFilter').value;
+
+      const filtered = allJobs.filter(job => {
+        const matchesText = `${job.role} ${job.company} ${job.location} ${job.summary}`.toLowerCase().includes(query);
+        const matchesMode = mode === 'ALL' || job.work_mode.includes(mode);
+        let matchesVisa = true;
+        if (visa === 'ELIGIBLE') matchesVisa = job.visa_status !== 'No Sponsorship';
+        if (visa === 'Sponsors Visa') matchesVisa = job.visa_status === 'Sponsors Visa';
+        return matchesText && matchesMode && matchesVisa;
+      });
+
+      const tbody = document.getElementById('jobsBody');
+      if (!filtered.length) {
+        tbody.innerHTML = '<tr><td colspan="8">No matching jobs found.</td></tr>';
+        return;
+      }
+
+      tbody.innerHTML = filtered.map(j => {
+        const badgeClass = j.visa_status === 'Sponsors Visa' ? 'sponsors' : (j.visa_status === 'No Sponsorship' ? 'nosponsor' : 'unknown');
+        return `
+          <tr>
+            <td>${j.date_added || ''}</td>
+            <td><strong>${j.role}</strong></td>
+            <td>${j.company}</td>
+            <td>${j.location}</td>
+            <td>${j.work_mode}</td>
+            <td><span class="badge ${badgeClass}">${j.visa_status}</span></td>
+            <td>${j.summary}</td>
+            <td><a class="btn" href="${j.url}" target="_blank">Apply</a></td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    document.getElementById('searchInput').addEventListener('input', renderJobs);
+    document.getElementById('modeFilter').addEventListener('change', renderJobs);
+    document.getElementById('visaFilter').addEventListener('change', renderJobs);
+    loadJobs();
+  </script>
+</body>
+</html>
