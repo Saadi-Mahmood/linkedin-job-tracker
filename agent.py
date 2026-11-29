@@ -1,19 +1,24 @@
 import os
+import time
 import json
 import requests
 from datetime import datetime
 from openai import OpenAI
 
-client = OpenAI(api_key=os.environ["LLM_API_KEY"])
-APIFY_TOKEN = os.environ["APIFY_API_TOKEN"]
+client = OpenAI(api_key=os.environ["LLM_API_KEY"].strip())
+APIFY_TOKEN = os.environ["APIFY_API_TOKEN"].strip()
 SEEN_FILE = "seen_jobs.json"
 JOBS_JSON_FILE = "jobs.json"
 README_FILE = "README.md"
 
+# Apify Actor ID (use ~ instead of / for API calls)
+ACTOR_ID = "curious_coder~linkedin-jobs-scraper"
+
 def load_json(filepath, default):
     if os.path.exists(filepath):
         with open(filepath, "r") as f:
-            return json.load(f)
+            content = f.read().strip()
+            return json.loads(content) if content else default
     return default
 
 def save_json(filepath, data):
@@ -21,15 +26,50 @@ def save_json(filepath, data):
         json.dump(data, f, indent=2)
 
 def fetch_linkedin_jobs():
-    url = f"https://apify.com{APIFY_TOKEN}"
+    # 1. Start the Apify Actor asynchronously
+    run_url = f"https://apify.com{ACTOR_ID}/runs?token={APIFY_TOKEN}"
+    
+    # Full LinkedIn search URLs (Past 24 hours: f_TPR=r86400, Remote: f_WT=2)
     search_urls = [
         "https://linkedin.com",
         "https://linkedin.com"
     ]
     payload = {"urls": search_urls, "count": 25}
-    response = requests.post(url, json=payload)
-    response.raise_for_status()
-    return response.json()
+
+    print(f"Starting Apify actor: {ACTOR_ID}...")
+    res = requests.post(run_url, json=payload)
+    
+    if res.status_code != 201:
+        raise RuntimeError(f"Apify start failed (HTTP {res.status_code}): {res.text[:500]}")
+
+    run_data = res.json()["data"]
+    run_id = run_data["id"]
+    dataset_id = run_data["defaultDatasetId"]
+    print(f"Run started (ID: {run_id}). Waiting for completion...")
+
+    # 2. Poll until the scraper finishes
+    status_url = f"https://apify.com{run_id}?token={APIFY_TOKEN}"
+    for _ in range(36):
+        time.sleep(5)
+        status_res = requests.get(status_url).json()
+        status = status_res["data"]["status"]
+        print(f"Scraper status: {status}")
+        if status == "SUCCEEDED":
+            break
+        elif status in ("FAILED", "ABORTED", "TIMED-OUT"):
+            raise RuntimeError(f"Apify run ended with status: {status}")
+    else:
+        raise TimeoutError("Apify run took longer than 3 minutes.")
+
+    # 3. Fetch the results from the dataset
+    items_url = f"https://apify.com{dataset_id}/items?token={APIFY_TOKEN}"
+    items_res = requests.get(items_url)
+    
+    if not items_res.text.strip():
+        print("Warning: Dataset response was empty.")
+        return []
+        
+    return items_res.json()
 
 def process_jobs_with_ai(raw_jobs):
     condensed_jobs = [
@@ -39,7 +79,6 @@ def process_jobs_with_ai(raw_jobs):
             "company": job.get("companyName"),
             "location": job.get("location"),
             "url": job.get("jobUrl"),
-            # Increased to 3500 chars so visa clauses at the bottom of JDs aren't cut off
             "description": (job.get("description") or "")[:3500] 
         }
         for job in raw_jobs
@@ -73,7 +112,7 @@ def process_jobs_with_ai(raw_jobs):
         messages=[{"role": "user", "content": prompt}],
         temperature=0.1
     )
-    data = json.loads(response.choices.message.content)
+    data = json.loads(response.choices[0].message.content)
     return data.get("jobs", [])
 
 def update_files(new_structured_jobs):
