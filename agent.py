@@ -3,6 +3,7 @@ import time
 import json
 import requests
 from datetime import datetime
+from urllib.parse import urlencode
 from openai import OpenAI
 
 client = OpenAI(api_key=os.environ["LLM_API_KEY"].strip())
@@ -11,8 +12,9 @@ SEEN_FILE = "seen_jobs.json"
 JOBS_JSON_FILE = "jobs.json"
 README_FILE = "README.md"
 
-# Apify Actor ID (use ~ instead of / for API calls)
 ACTOR_ID = "curious_coder~linkedin-jobs-scraper"
+APIFY_BASE = "https://" + "://apify.com" + "/v2"
+LINKEDIN_SEARCH = "https://" + "://linkedin.com" + "/jobs/search/?"
 
 def load_json(filepath, default):
     if os.path.exists(filepath):
@@ -26,13 +28,24 @@ def save_json(filepath, data):
         json.dump(data, f, indent=2)
 
 def fetch_linkedin_jobs():
-    # 1. Start the Apify Actor asynchronously
-    run_url = f"https://://apify.com{ACTOR_ID}/runs?token={APIFY_TOKEN}"
+    # 1. Build clean API URLs safely
+    run_url = f"{APIFY_BASE}/acts/{ACTOR_ID}/runs?token={APIFY_TOKEN}"
     
-    # Full LinkedIn search URLs (Past 24 hours: f_TPR=r86400, Remote: f_WT=2)
+    portland_query = urlencode({
+        "keywords": "Program Manager",
+        "location": "Portland, Oregon, United States",
+        "f_TPR": "r86400"
+    })
+    remote_query = urlencode({
+        "keywords": "Technical Program Manager",
+        "location": "United States",
+        "f_WT": "2",
+        "f_TPR": "r86400"
+    })
+    
     search_urls = [
-        "https://://linkedin.com",
-        "https://://linkedin.com"
+        LINKEDIN_SEARCH + portland_query,
+        LINKEDIN_SEARCH + remote_query
     ]
     payload = {"urls": search_urls, "count": 25}
 
@@ -48,7 +61,7 @@ def fetch_linkedin_jobs():
     print(f"Run started (ID: {run_id}). Waiting for completion...")
 
     # 2. Poll until the scraper finishes
-    status_url = f"https://://apify.com{run_id}?token={APIFY_TOKEN}"
+    status_url = f"{APIFY_BASE}/actor-runs/{run_id}?token={APIFY_TOKEN}"
     for _ in range(36):
         time.sleep(5)
         status_res = requests.get(status_url).json()
@@ -62,7 +75,7 @@ def fetch_linkedin_jobs():
         raise TimeoutError("Apify run took longer than 3 minutes.")
 
     # 3. Fetch the results from the dataset
-    items_url = f"https://://apify.com{dataset_id}/items?token={APIFY_TOKEN}"
+    items_url = f"{APIFY_BASE}/datasets/{dataset_id}/items?token={APIFY_TOKEN}"
     items_res = requests.get(items_url)
     
     if not items_res.text.strip():
@@ -112,7 +125,7 @@ def process_jobs_with_ai(raw_jobs):
         messages=[{"role": "user", "content": prompt}],
         temperature=0.1
     )
-    data = json.loads(response.choices[0].message.content)
+    data = json.loads(response.choices.message.content)
     return data.get("jobs", [])
 
 def update_files(new_structured_jobs):
@@ -122,14 +135,12 @@ def update_files(new_structured_jobs):
 
     today = datetime.now().strftime("%Y-%m-%d")
     
-    # 1. Update jobs.json (prepend newest jobs to top)
     existing_jobs = load_json(JOBS_JSON_FILE, [])
     for job in new_structured_jobs:
         job["date_added"] = today
     updated_jobs = new_structured_jobs + existing_jobs
     save_json(JOBS_JSON_FILE, updated_jobs)
 
-    # 2. Update README.md
     if not os.path.exists(README_FILE):
         with open(README_FILE, "w") as f:
             f.write("# Portland & Remote Program Manager Jobs\n\n")
