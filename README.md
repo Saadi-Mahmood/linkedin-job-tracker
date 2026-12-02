@@ -22,3 +22,10 @@
 | 2026-12-01 | Mgr, Quality Programs | Lam Research | Tualatin, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Manage quality assurance programs. | [Apply](None) |
 | 2026-12-01 | 8D Program Manager | Lam Research | Tualatin, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Lead 8D problem-solving initiatives. | [Apply](None) |
 | 2026-12-01 | Engineering Program Manager #27083 | Blue Chip Talent | Portland, Oregon Metropolitan Area | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Manage engineering projects. | [Apply](None) |
+| 2026-12-02 | Microsoft Dynamics Manager, Functional Transformation | Deloitte | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Focus on Microsoft Dynamics and functional transformation. | [Apply](None) |
+| 2026-12-02 | People Consulting - SAP SuccessFactors Employee Central Payroll - Manager | EY | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Manage SAP SuccessFactors payroll consulting projects. | [Apply](None) |
+| 2026-12-02 | People Consulting - SAP SuccessFactors Employee Central Payroll - Senior Manager | EY | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Lead SAP SuccessFactors payroll consulting initiatives. | [Apply](None) |
+| 2026-12-02 | Materials Program Manager (Contract) | Intel | Hillsboro, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Manage materials programs in semiconductor industry. | [Apply](None) |
+| 2026-12-02 | Supply Chain Program Manager (BOM) | Applicantz | Tualatin, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Focus on supply chain management and BOM. | [Apply](None) |
+| 2026-12-02 | Engineering Manager- Technical Program Manager | PwC | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Lead engineering projects and technical program management. | [Apply](None) |
+| 2026-12-02 | Program Manager | Edgewater Federal Solutions, Inc. | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | General program management responsibilities. | [Apply](None) |
