@@ -29,3 +29,13 @@
 | 2026-12-02 | Supply Chain Program Manager (BOM) | Applicantz | Tualatin, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Focus on supply chain management and BOM. | [Apply](None) |
 | 2026-12-02 | Engineering Manager- Technical Program Manager | PwC | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Lead engineering projects and technical program management. | [Apply](None) |
 | 2026-12-02 | Program Manager | Edgewater Federal Solutions, Inc. | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | General program management responsibilities. | [Apply](None) |
+| 2026-12-03 | Technical Program Manager | Vontier | United States | Remote | ⚪ Not Mentioned | Focus on technical program management in engineering. | [Apply](None) |
+| 2026-12-03 | Lead Principal Technical Program Manager, LVV | Archer | United States | Remote | ⚪ Not Mentioned | Lead technical programs in innovative vehicle technology. | [Apply](None) |
+| 2026-12-03 | Technical Program Manager, Platform Engineering | Modular, a Qualcomm company | California, United States | Not Mentioned | ⚪ Not Mentioned | Manage platform engineering projects at Qualcomm. | [Apply](None) |
+| 2026-12-03 | Technical Program Manager, Enterprise Security | Delinea | United States | Remote | ⚪ Not Mentioned | Oversee enterprise security program management. | [Apply](None) |
+| 2026-12-03 | Technical Program Manager (Remote, United States) | TalentHop | United States | Remote | ⚪ Not Mentioned | Remote technical program management role. | [Apply](None) |
+| 2026-12-03 | Sr. Principal Technical Program Manager, Hyperscale | Ladders | United States | Remote | ⚪ Not Mentioned | Lead hyperscale technical program initiatives. | [Apply](None) |
+| 2026-12-03 | (USA) Staff, Technical Program Manager | Ladders | United States | Remote | ⚪ Not Mentioned | Staff level technical program management position. | [Apply](None) |
+| 2026-12-03 | Principal Technical Program Manager, AI Infrastructure | Microsoft | United States | Remote | ⚪ Not Mentioned | Manage AI infrastructure technical programs. | [Apply](None) |
+| 2026-12-03 | Senior Technical Program Manager, Engineering | Vultr | United States | Remote | ⚪ Not Mentioned | Senior role in engineering program management. | [Apply](None) |
+| 2026-12-03 | Staff Technical Program Manager, AI-Native Delivery | AutoTune | Greater Boston | Not Mentioned | ⚪ Not Mentioned | Focus on AI-native delivery program management. | [Apply](None) |

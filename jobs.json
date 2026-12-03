@@ -1,5 +1,105 @@
 [
   {
+    "role": "Technical Program Manager",
+    "company": "Vontier",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Focus on technical program management in engineering.",
+    "url": null,
+    "date_added": "2026-12-03"
+  },
+  {
+    "role": "Lead Principal Technical Program Manager, LVV",
+    "company": "Archer",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Lead technical programs in innovative vehicle technology.",
+    "url": null,
+    "date_added": "2026-12-03"
+  },
+  {
+    "role": "Technical Program Manager, Platform Engineering",
+    "company": "Modular, a Qualcomm company",
+    "location": "California, United States",
+    "work_mode": "Not Mentioned",
+    "visa_status": "Not Mentioned",
+    "summary": "Manage platform engineering projects at Qualcomm.",
+    "url": null,
+    "date_added": "2026-12-03"
+  },
+  {
+    "role": "Technical Program Manager, Enterprise Security",
+    "company": "Delinea",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Oversee enterprise security program management.",
+    "url": null,
+    "date_added": "2026-12-03"
+  },
+  {
+    "role": "Technical Program Manager (Remote, United States)",
+    "company": "TalentHop",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Remote technical program management role.",
+    "url": null,
+    "date_added": "2026-12-03"
+  },
+  {
+    "role": "Sr. Principal Technical Program Manager, Hyperscale",
+    "company": "Ladders",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Lead hyperscale technical program initiatives.",
+    "url": null,
+    "date_added": "2026-12-03"
+  },
+  {
+    "role": "(USA) Staff, Technical Program Manager",
+    "company": "Ladders",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Staff level technical program management position.",
+    "url": null,
+    "date_added": "2026-12-03"
+  },
+  {
+    "role": "Principal Technical Program Manager, AI Infrastructure",
+    "company": "Microsoft",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Manage AI infrastructure technical programs.",
+    "url": null,
+    "date_added": "2026-12-03"
+  },
+  {
+    "role": "Senior Technical Program Manager, Engineering",
+    "company": "Vultr",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Senior role in engineering program management.",
+    "url": null,
+    "date_added": "2026-12-03"
+  },
+  {
+    "role": "Staff Technical Program Manager, AI-Native Delivery",
+    "company": "AutoTune",
+    "location": "Greater Boston",
+    "work_mode": "Not Mentioned",
+    "visa_status": "Not Mentioned",
+    "summary": "Focus on AI-native delivery program management.",
+    "url": null,
+    "date_added": "2026-12-03"
+  },
+  {
     "role": "Microsoft Dynamics Manager, Functional Transformation",
     "company": "Deloitte",
     "location": "Portland, OR",
