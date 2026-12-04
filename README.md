@@ -39,3 +39,12 @@
 | 2026-12-03 | Principal Technical Program Manager, AI Infrastructure | Microsoft | United States | Remote | ⚪ Not Mentioned | Manage AI infrastructure technical programs. | [Apply](None) |
 | 2026-12-03 | Senior Technical Program Manager, Engineering | Vultr | United States | Remote | ⚪ Not Mentioned | Senior role in engineering program management. | [Apply](None) |
 | 2026-12-03 | Staff Technical Program Manager, AI-Native Delivery | AutoTune | Greater Boston | Not Mentioned | ⚪ Not Mentioned | Focus on AI-native delivery program management. | [Apply](None) |
+| 2026-12-04 | Technical Program Manager | KLA | Hillsboro, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Focus on semiconductor technology and program management. | [Apply](None) |
+| 2026-12-04 | Technical Program Manager II, Data and Technology, Global Sustainability | Google | Portland, OR | Remote | ⚪ Not Mentioned | Manage data and technology for sustainability initiatives. | [Apply](None) |
+| 2026-12-04 | Technical Program Manager, Technology Operations & AI Enablement | Ampere | Portland, OR | Remote | ⚪ Not Mentioned | Oversee technology operations and AI projects. | [Apply](None) |
+| 2026-12-04 | Supply Chain Program Manager (Contract) | Intel | Hillsboro, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Manage supply chain projects in semiconductor industry. | [Apply](None) |
+| 2026-12-04 | Program Manager 3 | Onto Innovation | Hillsboro, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Focus on program management in semiconductor technology. | [Apply](None) |
+| 2026-12-04 | Program/Project Manager 2 | Lam Research | Tualatin, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Manage projects in semiconductor manufacturing. | [Apply](None) |
+| 2026-12-04 | Principal, Program Manager- Business Operations | Entegris | Hillsboro, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Lead business operations in semiconductor sector. | [Apply](None) |
+| 2026-12-04 | Digital Grid, Senior Manager | PwC | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Manage digital grid projects and initiatives. | [Apply](None) |
+| 2026-12-04 | Supply Chain Program Manager (BOM) | Applicantz | Tualatin, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Focus on supply chain management and BOM. | [Apply](None) |

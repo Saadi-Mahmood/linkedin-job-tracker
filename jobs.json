@@ -1,6 +1,96 @@
 [
   {
     "role": "Technical Program Manager",
+    "company": "KLA",
+    "location": "Hillsboro, OR",
+    "work_mode": "Hybrid/On-site (Portland)",
+    "visa_status": "Not Mentioned",
+    "summary": "Focus on semiconductor technology and program management.",
+    "url": null,
+    "date_added": "2026-12-04"
+  },
+  {
+    "role": "Technical Program Manager II, Data and Technology, Global Sustainability",
+    "company": "Google",
+    "location": "Portland, OR",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Manage data and technology for sustainability initiatives.",
+    "url": null,
+    "date_added": "2026-12-04"
+  },
+  {
+    "role": "Technical Program Manager, Technology Operations & AI Enablement",
+    "company": "Ampere",
+    "location": "Portland, OR",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Oversee technology operations and AI projects.",
+    "url": null,
+    "date_added": "2026-12-04"
+  },
+  {
+    "role": "Supply Chain Program Manager (Contract)",
+    "company": "Intel",
+    "location": "Hillsboro, OR",
+    "work_mode": "Hybrid/On-site (Portland)",
+    "visa_status": "Not Mentioned",
+    "summary": "Manage supply chain projects in semiconductor industry.",
+    "url": null,
+    "date_added": "2026-12-04"
+  },
+  {
+    "role": "Program Manager 3",
+    "company": "Onto Innovation",
+    "location": "Hillsboro, OR",
+    "work_mode": "Hybrid/On-site (Portland)",
+    "visa_status": "Not Mentioned",
+    "summary": "Focus on program management in semiconductor technology.",
+    "url": null,
+    "date_added": "2026-12-04"
+  },
+  {
+    "role": "Program/Project Manager 2",
+    "company": "Lam Research",
+    "location": "Tualatin, OR",
+    "work_mode": "Hybrid/On-site (Portland)",
+    "visa_status": "Not Mentioned",
+    "summary": "Manage projects in semiconductor manufacturing.",
+    "url": null,
+    "date_added": "2026-12-04"
+  },
+  {
+    "role": "Principal, Program Manager- Business Operations",
+    "company": "Entegris",
+    "location": "Hillsboro, OR",
+    "work_mode": "Hybrid/On-site (Portland)",
+    "visa_status": "Not Mentioned",
+    "summary": "Lead business operations in semiconductor sector.",
+    "url": null,
+    "date_added": "2026-12-04"
+  },
+  {
+    "role": "Digital Grid, Senior Manager",
+    "company": "PwC",
+    "location": "Portland, OR",
+    "work_mode": "Hybrid/On-site (Portland)",
+    "visa_status": "Not Mentioned",
+    "summary": "Manage digital grid projects and initiatives.",
+    "url": null,
+    "date_added": "2026-12-04"
+  },
+  {
+    "role": "Supply Chain Program Manager (BOM)",
+    "company": "Applicantz",
+    "location": "Tualatin, OR",
+    "work_mode": "Hybrid/On-site (Portland)",
+    "visa_status": "Not Mentioned",
+    "summary": "Focus on supply chain management and BOM.",
+    "url": null,
+    "date_added": "2026-12-04"
+  },
+  {
+    "role": "Technical Program Manager",
     "company": "Vontier",
     "location": "United States",
     "work_mode": "Remote",
