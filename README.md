@@ -48,3 +48,20 @@
 | 2026-12-04 | Principal, Program Manager- Business Operations | Entegris | Hillsboro, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Lead business operations in semiconductor sector. | [Apply](None) |
 | 2026-12-04 | Digital Grid, Senior Manager | PwC | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Manage digital grid projects and initiatives. | [Apply](None) |
 | 2026-12-04 | Supply Chain Program Manager (BOM) | Applicantz | Tualatin, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Focus on supply chain management and BOM. | [Apply](None) |
+| 2026-12-05 | Technical Program Manager | Network Deployment | Piper Companies | United States | Remote | ⚪ Not Mentioned | Focus on network deployment and technical program management. | [Apply](None) |
+| 2026-12-05 | Operations Program Manager 5 | Archer | United States | Remote | ⚪ Not Mentioned | Operations management with a focus on technical processes. | [Apply](None) |
+| 2026-12-05 | Staff Secure Delivery Manager | Datavant | United States | Remote | ⚪ Not Mentioned | Manage secure delivery processes in a technical environment. | [Apply](None) |
+| 2026-12-05 | Lead Technical Project Manager | L5 Mission Critical | United States | Remote | ⚪ Not Mentioned | Lead technical projects in mission-critical environments. | [Apply](None) |
+| 2026-12-05 | Senior Program Manager (Enterprise Platform Development) | Jabil | United States | Remote | ⚪ Not Mentioned | Focus on enterprise platform development and management. | [Apply](None) |
+| 2026-12-05 | Principal Program Manager | symplr | United States | Remote | ⚪ Not Mentioned | Lead program management initiatives in a technical setting. | [Apply](None) |
+| 2026-12-05 | Senior IT Project Manager | Kontoor Brands, Inc. | United States | Remote | ⚪ Not Mentioned | Manage IT projects with a focus on technical solutions. | [Apply](None) |
+| 2026-12-05 | Oracle Cloud Program Manager | Peloton Consulting Group | United States | Remote | ⚪ Not Mentioned | Manage Oracle Cloud projects and technical programs. | [Apply](None) |
+| 2026-12-05 | AI Program Lead | NELSON Worldwide | United States | Remote | ⚪ Not Mentioned | Lead AI program initiatives in a technical environment. | [Apply](None) |
+| 2026-12-05 | Principal Program Manager (Enterprise Platform Development) | Jabil | United States | Remote | ⚪ Not Mentioned | Lead enterprise platform development projects. | [Apply](None) |
+| 2026-12-05 | Lead Principal Technical Program Manager | Oracle | United States | Remote | ⚪ Not Mentioned | Lead technical program management at Oracle. | [Apply](None) |
+| 2026-12-05 | Principal Technical Program Manager - GPU Delivery | Oracle | United States | Remote | ⚪ Not Mentioned | Manage GPU delivery programs in a technical setting. | [Apply](None) |
+| 2026-12-05 | Principal Technical Program Manager - AI Infrastructure, Core Inference Engine Platform | Microsoft | United States | Remote | ⚪ Not Mentioned | Lead AI infrastructure program management. | [Apply](None) |
+| 2026-12-05 | Senior Technical Program Manager - AI Infrastructure, Core Inference Engine Platform | Microsoft | United States | Remote | ⚪ Not Mentioned | Manage AI infrastructure technical programs. | [Apply](None) |
+| 2026-12-05 | Staff Technical Program Manager (Remote) | Rula | United States | Remote | ⚪ Not Mentioned | Technical program management in a remote setting. | [Apply](None) |
+| 2026-12-05 | Sr. Technical Program Manager | Remote Hunter | United States | Remote | ⚪ Not Mentioned | Senior role in technical program management. | [Apply](None) |
+| 2026-12-05 | Technical Program Manager, Model Delivery | Cohere | San Francisco, CA | Not Mentioned | ⚪ Not Mentioned | Manage model delivery in a technical environment. | [Apply](None) |
