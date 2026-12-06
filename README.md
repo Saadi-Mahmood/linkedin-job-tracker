@@ -65,3 +65,12 @@
 | 2026-12-05 | Staff Technical Program Manager (Remote) | Rula | United States | Remote | ⚪ Not Mentioned | Technical program management in a remote setting. | [Apply](None) |
 | 2026-12-05 | Sr. Technical Program Manager | Remote Hunter | United States | Remote | ⚪ Not Mentioned | Senior role in technical program management. | [Apply](None) |
 | 2026-12-05 | Technical Program Manager, Model Delivery | Cohere | San Francisco, CA | Not Mentioned | ⚪ Not Mentioned | Manage model delivery in a technical environment. | [Apply](None) |
+| 2026-12-06 | I&C Engineer - Semiconductor Facilities | KALCON | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Focus on semiconductor facilities engineering. | [Apply](None) |
+| 2026-12-06 | Senior Quality Engineering Manager | MKS Inc. | Beaverton, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Lead quality engineering for software and hardware. | [Apply](None) |
+| 2026-12-06 | Oracle Fusion ERP Functional Lead – O2C and Project Accounting | Marcus & Millichap | Beaverton, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Manage Oracle ERP solutions for O2C. | [Apply](None) |
+| 2026-12-06 | Data Center Project Manager, Transformer Services | Hitachi Energy | Hillsboro, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Oversee data center transformer projects. | [Apply](None) |
+| 2026-12-06 | ServiceNow -ServiceNow Enterprise Service Mgmt (ESM) - Manager - Tech Cons - Open Location | EY | Portland, OR | Remote | ⚪ Not Mentioned | Manage ServiceNow ESM implementations. | [Apply](None) |
+| 2026-12-06 | Cyber Manager: Full Stack | Deloitte | Portland, OR | Remote | ⚪ Not Mentioned | Lead full stack cyber security projects. | [Apply](None) |
+| 2026-12-06 | Cyber - Data Protection Microsoft Architect - Manager - Consulting | EY | Portland, OR | Remote | ⚪ Not Mentioned | Architect data protection solutions on Microsoft platforms. | [Apply](None) |
+| 2026-12-06 | Program/Project Manager 5 | Lam Research | Tualatin, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Manage complex programs in semiconductor industry. | [Apply](None) |
+| 2026-12-06 | AWS Certification Program Leader, AWS Certification | Amazon Web Services (AWS) | Portland, OR | Remote | ⚪ Not Mentioned | Lead AWS certification program initiatives. | [Apply](None) |
