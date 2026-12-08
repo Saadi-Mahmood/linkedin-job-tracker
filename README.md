@@ -74,3 +74,10 @@
 | 2026-12-06 | Cyber - Data Protection Microsoft Architect - Manager - Consulting | EY | Portland, OR | Remote | ⚪ Not Mentioned | Architect data protection solutions on Microsoft platforms. | [Apply](None) |
 | 2026-12-06 | Program/Project Manager 5 | Lam Research | Tualatin, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Manage complex programs in semiconductor industry. | [Apply](None) |
 | 2026-12-06 | AWS Certification Program Leader, AWS Certification | Amazon Web Services (AWS) | Portland, OR | Remote | ⚪ Not Mentioned | Lead AWS certification program initiatives. | [Apply](None) |
+| 2026-12-08 | Technical Program Manager | General Dynamics Information Technology | United States | Remote | ⚪ Not Mentioned | Focus on technical program management in IT. | [Apply](None) |
+| 2026-12-08 | Senior Program Manager, Enterprise Technology & AI | GitLab | United States | Remote | ⚪ Not Mentioned | Lead enterprise technology and AI initiatives. | [Apply](None) |
+| 2026-12-08 | (USA) Principal, Technical Program Manager | Ladders | United States | Remote | ⚪ Not Mentioned | Principal role in technical program management. | [Apply](None) |
+| 2026-12-08 | Technical Program Manager | TalentHop | United States | Remote | ⚪ Not Mentioned | Manage technical programs across various domains. | [Apply](None) |
+| 2026-12-08 | Distinguished Technical Program Manager, Yahoo DSP Engineering | Yahoo | United States | Remote | ⚪ Not Mentioned | Lead DSP engineering projects at Yahoo. | [Apply](None) |
+| 2026-12-08 | Staff Technical Program Manager (Remote) | TalentHop | United States | Remote | ⚪ Not Mentioned | Staff level technical program management role. | [Apply](None) |
+| 2026-12-08 | Technical Program Manager - IT & Security | Playlist | United States | Remote | ⚪ Not Mentioned | Focus on IT and security program management. | [Apply](None) |
