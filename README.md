@@ -81,3 +81,8 @@
 | 2026-12-08 | Distinguished Technical Program Manager, Yahoo DSP Engineering | Yahoo | United States | Remote | ⚪ Not Mentioned | Lead DSP engineering projects at Yahoo. | [Apply](None) |
 | 2026-12-08 | Staff Technical Program Manager (Remote) | TalentHop | United States | Remote | ⚪ Not Mentioned | Staff level technical program management role. | [Apply](None) |
 | 2026-12-08 | Technical Program Manager - IT & Security | Playlist | United States | Remote | ⚪ Not Mentioned | Focus on IT and security program management. | [Apply](None) |
+| 2026-12-09 | Oracle Services - Order-to-Revenue and ERP Finance Senior Manager - Tech Consulting - Open Location | EY | Portland, OR | Remote | ⚪ Not Mentioned | ERP Finance management and consulting. | [Apply](None) |
+| 2026-12-09 | Global Supply OBC Chain Manager | Applicantz | Tualatin, OR | Remote | ⚪ Not Mentioned | Supply chain management and operations. | [Apply](None) |
+| 2026-12-09 | ServiceNow - Enterprise Service Mgmt Transformation (ESM) Senior Manager - Tech Cons - Open Location | EY | Portland, OR | Remote | ⚪ Not Mentioned | Enterprise service management transformation. | [Apply](None) |
+| 2026-12-09 | Oracle OPAL Technical Transformation Manager | Deloitte | Portland, OR | Remote | ⚪ Not Mentioned | Technical transformation management for Oracle OPAL. | [Apply](None) |
+| 2026-12-09 | Technical Project Manager | LAIKA Studios | Hillsboro, OR | Remote | ⚪ Not Mentioned | Technical project management in animation. | [Apply](None) |
