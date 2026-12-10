@@ -86,3 +86,16 @@
 | 2026-12-09 | ServiceNow - Enterprise Service Mgmt Transformation (ESM) Senior Manager - Tech Cons - Open Location | EY | Portland, OR | Remote | ⚪ Not Mentioned | Enterprise service management transformation. | [Apply](None) |
 | 2026-12-09 | Oracle OPAL Technical Transformation Manager | Deloitte | Portland, OR | Remote | ⚪ Not Mentioned | Technical transformation management for Oracle OPAL. | [Apply](None) |
 | 2026-12-09 | Technical Project Manager | LAIKA Studios | Hillsboro, OR | Remote | ⚪ Not Mentioned | Technical project management in animation. | [Apply](None) |
+| 2026-12-10 | Technical Program Manager | Cloud Infrastructure & Migration | NinjaOne | United States | Remote | ⚪ Not Mentioned | Focus on cloud infrastructure and migration projects. | [Apply](None) |
+| 2026-12-10 | Technical Program Manager, Product & Technology Strategic Partnerships | SentinelOne | United States | Remote | ⚪ Not Mentioned | Manage strategic partnerships in technology. | [Apply](None) |
+| 2026-12-10 | Senior Technical Program Manager(Infra, silicon Manufacturing,Data Center, Supply Chain, SAP)(W2 only-remote) | Yochana | California, United States | Remote | ⚪ Not Mentioned | Lead silicon manufacturing and supply chain projects. | [Apply](None) |
+| 2026-12-10 | Technical Program Manager | Yochana | California, United States | Remote | ⚪ Not Mentioned | Oversee technical program management initiatives. | [Apply](None) |
+| 2026-12-10 | Staff Technical Program Manager (AI Native) | Life360 | United States | Remote | ⚪ Not Mentioned | Focus on AI-driven technical program management. | [Apply](None) |
+| 2026-12-10 | Senior Principal Technical Program Manager - Compute New Product Introduction | Oracle | United States | Remote | ⚪ Not Mentioned | Lead new product introductions in compute. | [Apply](None) |
+| 2026-12-10 | Senior Technical Program Manager (OCI/Region Build) | Oracle | United States | Remote | ⚪ Not Mentioned | Manage OCI region build projects. | [Apply](None) |
+| 2026-12-10 | Technical Program Manager | TalentHop | United States | Remote | ⚪ Not Mentioned | Oversee various technical program initiatives. | [Apply](None) |
+| 2026-12-10 | Senior Technical Program Manager | TalentHop | United States | Remote | ⚪ Not Mentioned | Lead senior technical program management efforts. | [Apply](None) |
+| 2026-12-10 | Technical Program Manager | Hewlett Packard Enterprise | Miami Lakes, FL | Remote | ⚪ Not Mentioned | Manage technical programs at HPE. | [Apply](None) |
+| 2026-12-10 | Technical Program Manager, AI | Figma | New York, NY | Remote | ⚪ Not Mentioned | Focus on AI-related technical program management. | [Apply](None) |
+| 2026-12-10 | Senior Technical Program Manager - Security & Identity | New Relic | Las Vegas, NV | Remote | ⚪ Not Mentioned | Lead security and identity program management. | [Apply](None) |
+| 2026-12-10 | Senior Technical Program Manager, GPU Infrastructure & Capacity Management | Cohere | San Francisco, CA | Remote | ⚪ Not Mentioned | Manage GPU infrastructure and capacity projects. | [Apply](None) |
