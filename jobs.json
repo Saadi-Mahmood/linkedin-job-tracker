@@ -1,5 +1,125 @@
 [
   {
+    "role": "Senior IT Program Manager",
+    "company": "Synopsys Inc",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Focus on IT program management and software development.",
+    "url": null,
+    "date_added": "2026-12-13"
+  },
+  {
+    "role": "Professional Services, Program Manager",
+    "company": "GitLab",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Manage professional services and client engagements.",
+    "url": null,
+    "date_added": "2026-12-13"
+  },
+  {
+    "role": "Sr. Technical Program Manager",
+    "company": "Swooped",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Lead technical programs and project delivery.",
+    "url": null,
+    "date_added": "2026-12-13"
+  },
+  {
+    "role": "Senior CX Program Manager",
+    "company": "Microsoft",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Focus on customer experience and program management.",
+    "url": null,
+    "date_added": "2026-12-13"
+  },
+  {
+    "role": "Technical Program Manager",
+    "company": "TalentHop",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Oversee technical projects and program execution.",
+    "url": null,
+    "date_added": "2026-12-13"
+  },
+  {
+    "role": "Senior Program Manager",
+    "company": "Haystack",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Manage programs focusing on software solutions.",
+    "url": null,
+    "date_added": "2026-12-13"
+  },
+  {
+    "role": "Lead Principal Technical Program Manager - Robotics",
+    "company": "Oracle",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Lead robotics program management and technical initiatives.",
+    "url": null,
+    "date_added": "2026-12-13"
+  },
+  {
+    "role": "Senior Technical Program Manager",
+    "company": "TalentHop",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Drive technical program management and delivery.",
+    "url": null,
+    "date_added": "2026-12-13"
+  },
+  {
+    "role": "Principal Technical Program Manager - Azure Storage Platforms",
+    "company": "Microsoft",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Manage Azure storage platforms and technical programs.",
+    "url": null,
+    "date_added": "2026-12-13"
+  },
+  {
+    "role": "Senior Integrated Technical Customer Program Manager",
+    "company": "NVIDIA",
+    "location": "Texas, United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Focus on customer integration and technical program management.",
+    "url": null,
+    "date_added": "2026-12-13"
+  },
+  {
+    "role": "Senior Technical Program Manager, Onboarding, Growth & Yield",
+    "company": "Coinbase",
+    "location": "New York, NY",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Manage onboarding and growth technical programs.",
+    "url": null,
+    "date_added": "2026-12-13"
+  },
+  {
+    "role": "Senior Technical Program Manager",
+    "company": "Akamai Technologies",
+    "location": "Cambridge, MA",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Lead technical programs in cloud services.",
+    "url": null,
+    "date_added": "2026-12-13"
+  },
+  {
     "role": "Technical Program Manager | Cloud Infrastructure & Migration",
     "company": "NinjaOne",
     "location": "United States",

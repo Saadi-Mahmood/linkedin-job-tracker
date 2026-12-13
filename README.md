@@ -99,3 +99,15 @@
 | 2026-12-10 | Technical Program Manager, AI | Figma | New York, NY | Remote | ⚪ Not Mentioned | Focus on AI-related technical program management. | [Apply](None) |
 | 2026-12-10 | Senior Technical Program Manager - Security & Identity | New Relic | Las Vegas, NV | Remote | ⚪ Not Mentioned | Lead security and identity program management. | [Apply](None) |
 | 2026-12-10 | Senior Technical Program Manager, GPU Infrastructure & Capacity Management | Cohere | San Francisco, CA | Remote | ⚪ Not Mentioned | Manage GPU infrastructure and capacity projects. | [Apply](None) |
+| 2026-12-13 | Senior IT Program Manager | Synopsys Inc | United States | Remote | ⚪ Not Mentioned | Focus on IT program management and software development. | [Apply](None) |
+| 2026-12-13 | Professional Services, Program Manager | GitLab | United States | Remote | ⚪ Not Mentioned | Manage professional services and client engagements. | [Apply](None) |
+| 2026-12-13 | Sr. Technical Program Manager | Swooped | United States | Remote | ⚪ Not Mentioned | Lead technical programs and project delivery. | [Apply](None) |
+| 2026-12-13 | Senior CX Program Manager | Microsoft | United States | Remote | ⚪ Not Mentioned | Focus on customer experience and program management. | [Apply](None) |
+| 2026-12-13 | Technical Program Manager | TalentHop | United States | Remote | ⚪ Not Mentioned | Oversee technical projects and program execution. | [Apply](None) |
+| 2026-12-13 | Senior Program Manager | Haystack | United States | Remote | ⚪ Not Mentioned | Manage programs focusing on software solutions. | [Apply](None) |
+| 2026-12-13 | Lead Principal Technical Program Manager - Robotics | Oracle | United States | Remote | ⚪ Not Mentioned | Lead robotics program management and technical initiatives. | [Apply](None) |
+| 2026-12-13 | Senior Technical Program Manager | TalentHop | United States | Remote | ⚪ Not Mentioned | Drive technical program management and delivery. | [Apply](None) |
+| 2026-12-13 | Principal Technical Program Manager - Azure Storage Platforms | Microsoft | United States | Remote | ⚪ Not Mentioned | Manage Azure storage platforms and technical programs. | [Apply](None) |
+| 2026-12-13 | Senior Integrated Technical Customer Program Manager | NVIDIA | Texas, United States | Remote | ⚪ Not Mentioned | Focus on customer integration and technical program management. | [Apply](None) |
+| 2026-12-13 | Senior Technical Program Manager, Onboarding, Growth & Yield | Coinbase | New York, NY | Remote | ⚪ Not Mentioned | Manage onboarding and growth technical programs. | [Apply](None) |
+| 2026-12-13 | Senior Technical Program Manager | Akamai Technologies | Cambridge, MA | Remote | ⚪ Not Mentioned | Lead technical programs in cloud services. | [Apply](None) |
