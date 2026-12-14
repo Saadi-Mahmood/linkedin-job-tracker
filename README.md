@@ -111,3 +111,13 @@
 | 2026-12-13 | Senior Integrated Technical Customer Program Manager | NVIDIA | Texas, United States | Remote | ⚪ Not Mentioned | Focus on customer integration and technical program management. | [Apply](None) |
 | 2026-12-13 | Senior Technical Program Manager, Onboarding, Growth & Yield | Coinbase | New York, NY | Remote | ⚪ Not Mentioned | Manage onboarding and growth technical programs. | [Apply](None) |
 | 2026-12-13 | Senior Technical Program Manager | Akamai Technologies | Cambridge, MA | Remote | ⚪ Not Mentioned | Lead technical programs in cloud services. | [Apply](None) |
+| 2026-12-14 | Supply Chain Architect - Intel Foundry (Contract) | Intel | Hillsboro, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Focus on supply chain architecture for semiconductor foundry. | [Apply](None) |
+| 2026-12-14 | 3DIC Platform Wet and Plating Development Manager | Intel | Hillsboro, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Manage development for 3DIC platform in semiconductor. | [Apply](None) |
+| 2026-12-14 | FPGA Engineering Manager (MTD, Tualatin, OR) | Teradyne | Tualatin, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Lead FPGA engineering team for hardware solutions. | [Apply](None) |
+| 2026-12-14 | Director of Client Development – Design‑Build & EPC Capital Projects (Semiconductor) | BW Design Group | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Oversee semiconductor capital projects and client development. | [Apply](None) |
+| 2026-12-14 | Cyber Identity - Saviynt Engineering Manager | Deloitte | Portland, OR | Remote | ⚪ Not Mentioned | Manage engineering for cyber identity solutions. | [Apply](None) |
+| 2026-12-14 | Senior Manager, Programs - Global Expansion and New Initiatives | Affirm | Portland, OR | Remote | ⚪ Not Mentioned | Lead global expansion and new initiatives programs. | [Apply](None) |
+| 2026-12-14 | Supply Chain - Digital and AI Procurement Solution Architect - Sr Manager | EY | Portland, OR | Remote | ⚪ Not Mentioned | Architect digital and AI solutions for supply chain. | [Apply](None) |
+| 2026-12-14 | Program/Project Manager 4 | Lam Research | Tualatin, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Manage complex projects in semiconductor manufacturing. | [Apply](None) |
+| 2026-12-14 | Principal Program Manager | HDR | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Lead programs in engineering and project management. | [Apply](None) |
+| 2026-12-14 | Applications Development Manager | KLA | Hillsboro, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Manage applications development for semiconductor solutions. | [Apply](None) |
