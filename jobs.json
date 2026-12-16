@@ -1,5 +1,215 @@
 [
   {
+    "role": "Sr. Staff Technical Program Manager - Payments",
+    "company": "Ladders",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Focus on payments technology and program management.",
+    "url": null,
+    "date_added": "2026-12-16"
+  },
+  {
+    "role": "Principal Program Manager - Federal",
+    "company": "Snowflake",
+    "location": "District of Columbia, United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Lead federal program management initiatives.",
+    "url": null,
+    "date_added": "2026-12-16"
+  },
+  {
+    "role": "Staff Technical Program Manager (B2B)",
+    "company": "Okta",
+    "location": "Washington, DC",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Manage B2B technical programs and projects.",
+    "url": null,
+    "date_added": "2026-12-16"
+  },
+  {
+    "role": "Senior Technical Program Manager",
+    "company": "Oracle",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Oversee technical program management at Oracle.",
+    "url": null,
+    "date_added": "2026-12-16"
+  },
+  {
+    "role": "Technical Program Manager, AI Delivery",
+    "company": "Cohere",
+    "location": "San Francisco, CA",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Focus on AI delivery and program management.",
+    "url": null,
+    "date_added": "2026-12-16"
+  },
+  {
+    "role": "Principal R&D HW Prog Mgr",
+    "company": "Nokia",
+    "location": "California, United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Lead hardware program management in R&D.",
+    "url": null,
+    "date_added": "2026-12-16"
+  },
+  {
+    "role": "Technical Program Manager, Security",
+    "company": "TalentHop",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Manage security-focused technical programs.",
+    "url": null,
+    "date_added": "2026-12-16"
+  },
+  {
+    "role": "Principal Technical Program Manager (Compliance & Return)",
+    "company": "Vertex Inc.",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Oversee compliance and return program management.",
+    "url": null,
+    "date_added": "2026-12-16"
+  },
+  {
+    "role": "Sr. Staff Technical Program Manager, Photonics",
+    "company": "IonQ",
+    "location": "Boston, MA",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Lead photonics technical program management.",
+    "url": null,
+    "date_added": "2026-12-16"
+  },
+  {
+    "role": "Senior IT Program Manager \u2013 Agile Delivery & Governance",
+    "company": "Cognizant",
+    "location": "Louisville, KY",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Manage IT programs with agile methodologies.",
+    "url": null,
+    "date_added": "2026-12-16"
+  },
+  {
+    "role": "Sr. Staff Technical Program Manager - Data",
+    "company": "Ladders",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Focus on data-driven technical program management.",
+    "url": null,
+    "date_added": "2026-12-16"
+  },
+  {
+    "role": "Senior Technical Program Manager",
+    "company": "Haystack",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Oversee technical program management at Haystack.",
+    "url": null,
+    "date_added": "2026-12-16"
+  },
+  {
+    "role": "Technical Program Manager",
+    "company": "TalentHop",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Manage various technical programs.",
+    "url": null,
+    "date_added": "2026-12-16"
+  },
+  {
+    "role": "Technical Program Manager",
+    "company": "FORT Robotics",
+    "location": "Philadelphia, PA",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Focus on robotics technical program management.",
+    "url": null,
+    "date_added": "2026-12-16"
+  },
+  {
+    "role": "Principal Technical Program Manager, Customer Integration and Delivery",
+    "company": "Microsoft",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Lead customer integration and delivery programs.",
+    "url": null,
+    "date_added": "2026-12-16"
+  },
+  {
+    "role": "Lead Technical Program Manager",
+    "company": "Workiva",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Oversee technical program management at Workiva.",
+    "url": null,
+    "date_added": "2026-12-16"
+  },
+  {
+    "role": "Staff Technical Program Manager",
+    "company": "AlphaSense",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Manage technical programs at AlphaSense.",
+    "url": null,
+    "date_added": "2026-12-16"
+  },
+  {
+    "role": "Senior Technical Program Manager \u2013 AI Solution Delivery",
+    "company": "Lenovo",
+    "location": "Morrisville, NC",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Focus on AI solution delivery management.",
+    "url": null,
+    "date_added": "2026-12-16"
+  },
+  {
+    "role": "Senior Technical Program Manager, Applied AI",
+    "company": "LILT AI",
+    "location": "San Francisco, CA",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Manage applied AI technical programs.",
+    "url": null,
+    "date_added": "2026-12-16"
+  },
+  {
+    "role": "Senior Technical Program Manager, At-Scale GPU Clusters",
+    "company": "NVIDIA",
+    "location": "New York, United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Oversee GPU cluster program management.",
+    "url": null,
+    "date_added": "2026-12-16"
+  },
+  {
+    "role": "Senior Technical Program Manager, At-Scale GPU Clusters",
+    "company": "NVIDIA",
+    "location": "Oregon, United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Manage at-scale GPU cluster programs.",
+    "url": null,
+    "date_added": "2026-12-16"
+  },
+  {
     "role": "Senior Manager Tech Infrastructure",
     "company": "adidas",
     "location": "Portland, OR",

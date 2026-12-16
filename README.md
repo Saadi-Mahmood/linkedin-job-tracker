@@ -131,3 +131,24 @@
 | 2026-12-16 | Senior Program Manager, Digital Customer Experience (DCX) | Tektronix | Beaverton, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Lead digital customer experience programs. | [Apply](None) |
 | 2026-12-16 | Technical Program Management Engineer | Celestica | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Technical program management for engineering projects. | [Apply](None) |
 | 2026-12-16 | Engineering Program Manager #27161 | Blue Chip Talent | Portland, Oregon Metropolitan Area | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Manage engineering program initiatives. | [Apply](None) |
+| 2026-12-16 | Sr. Staff Technical Program Manager - Payments | Ladders | United States | Remote | ⚪ Not Mentioned | Focus on payments technology and program management. | [Apply](None) |
+| 2026-12-16 | Principal Program Manager - Federal | Snowflake | District of Columbia, United States | Remote | ⚪ Not Mentioned | Lead federal program management initiatives. | [Apply](None) |
+| 2026-12-16 | Staff Technical Program Manager (B2B) | Okta | Washington, DC | Remote | ⚪ Not Mentioned | Manage B2B technical programs and projects. | [Apply](None) |
+| 2026-12-16 | Senior Technical Program Manager | Oracle | United States | Remote | ⚪ Not Mentioned | Oversee technical program management at Oracle. | [Apply](None) |
+| 2026-12-16 | Technical Program Manager, AI Delivery | Cohere | San Francisco, CA | Remote | ⚪ Not Mentioned | Focus on AI delivery and program management. | [Apply](None) |
+| 2026-12-16 | Principal R&D HW Prog Mgr | Nokia | California, United States | Remote | ⚪ Not Mentioned | Lead hardware program management in R&D. | [Apply](None) |
+| 2026-12-16 | Technical Program Manager, Security | TalentHop | United States | Remote | ⚪ Not Mentioned | Manage security-focused technical programs. | [Apply](None) |
+| 2026-12-16 | Principal Technical Program Manager (Compliance & Return) | Vertex Inc. | United States | Remote | ⚪ Not Mentioned | Oversee compliance and return program management. | [Apply](None) |
+| 2026-12-16 | Sr. Staff Technical Program Manager, Photonics | IonQ | Boston, MA | Remote | ⚪ Not Mentioned | Lead photonics technical program management. | [Apply](None) |
+| 2026-12-16 | Senior IT Program Manager – Agile Delivery & Governance | Cognizant | Louisville, KY | Remote | ⚪ Not Mentioned | Manage IT programs with agile methodologies. | [Apply](None) |
+| 2026-12-16 | Sr. Staff Technical Program Manager - Data | Ladders | United States | Remote | ⚪ Not Mentioned | Focus on data-driven technical program management. | [Apply](None) |
+| 2026-12-16 | Senior Technical Program Manager | Haystack | United States | Remote | ⚪ Not Mentioned | Oversee technical program management at Haystack. | [Apply](None) |
+| 2026-12-16 | Technical Program Manager | TalentHop | United States | Remote | ⚪ Not Mentioned | Manage various technical programs. | [Apply](None) |
+| 2026-12-16 | Technical Program Manager | FORT Robotics | Philadelphia, PA | Remote | ⚪ Not Mentioned | Focus on robotics technical program management. | [Apply](None) |
+| 2026-12-16 | Principal Technical Program Manager, Customer Integration and Delivery | Microsoft | United States | Remote | ⚪ Not Mentioned | Lead customer integration and delivery programs. | [Apply](None) |
+| 2026-12-16 | Lead Technical Program Manager | Workiva | United States | Remote | ⚪ Not Mentioned | Oversee technical program management at Workiva. | [Apply](None) |
+| 2026-12-16 | Staff Technical Program Manager | AlphaSense | United States | Remote | ⚪ Not Mentioned | Manage technical programs at AlphaSense. | [Apply](None) |
+| 2026-12-16 | Senior Technical Program Manager – AI Solution Delivery | Lenovo | Morrisville, NC | Remote | ⚪ Not Mentioned | Focus on AI solution delivery management. | [Apply](None) |
+| 2026-12-16 | Senior Technical Program Manager, Applied AI | LILT AI | San Francisco, CA | Remote | ⚪ Not Mentioned | Manage applied AI technical programs. | [Apply](None) |
+| 2026-12-16 | Senior Technical Program Manager, At-Scale GPU Clusters | NVIDIA | New York, United States | Remote | ⚪ Not Mentioned | Oversee GPU cluster program management. | [Apply](None) |
+| 2026-12-16 | Senior Technical Program Manager, At-Scale GPU Clusters | NVIDIA | Oregon, United States | Remote | ⚪ Not Mentioned | Manage at-scale GPU cluster programs. | [Apply](None) |
