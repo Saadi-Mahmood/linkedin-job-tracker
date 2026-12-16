@@ -121,3 +121,13 @@
 | 2026-12-14 | Program/Project Manager 4 | Lam Research | Tualatin, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Manage complex projects in semiconductor manufacturing. | [Apply](None) |
 | 2026-12-14 | Principal Program Manager | HDR | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Lead programs in engineering and project management. | [Apply](None) |
 | 2026-12-14 | Applications Development Manager | KLA | Hillsboro, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Manage applications development for semiconductor solutions. | [Apply](None) |
+| 2026-12-16 | Senior Manager Tech Infrastructure | adidas | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Manage technical infrastructure projects and teams. | [Apply](None) |
+| 2026-12-16 | SAP Treasury Transformation Manager | Deloitte | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Lead SAP treasury transformation initiatives. | [Apply](None) |
+| 2026-12-16 | Oracle Cloud Finance - Manager | PwC | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Manage Oracle Cloud finance projects. | [Apply](None) |
+| 2026-12-16 | Supply Chain Project Manager | Russell Tobin | Tualatin, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Oversee supply chain project management. | [Apply](None) |
+| 2026-12-16 | 3D Printing - AMS Installations Program Manager & Data Analyst | HP | Vancouver, WA | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Manage 3D printing installations and data analysis. | [Apply](None) |
+| 2026-12-16 | Technology Consulting - TMT - Forward Deployed Engineer - Manager | EY | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Lead technology consulting projects. | [Apply](None) |
+| 2026-12-16 | Oracle Cloud PMO - Senior Manager | PwC | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Manage Oracle Cloud PMO initiatives. | [Apply](None) |
+| 2026-12-16 | Senior Program Manager, Digital Customer Experience (DCX) | Tektronix | Beaverton, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Lead digital customer experience programs. | [Apply](None) |
+| 2026-12-16 | Technical Program Management Engineer | Celestica | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Technical program management for engineering projects. | [Apply](None) |
+| 2026-12-16 | Engineering Program Manager #27161 | Blue Chip Talent | Portland, Oregon Metropolitan Area | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Manage engineering program initiatives. | [Apply](None) |
