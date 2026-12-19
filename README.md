@@ -152,3 +152,8 @@
 | 2026-12-16 | Senior Technical Program Manager, Applied AI | LILT AI | San Francisco, CA | Remote | ⚪ Not Mentioned | Manage applied AI technical programs. | [Apply](None) |
 | 2026-12-16 | Senior Technical Program Manager, At-Scale GPU Clusters | NVIDIA | New York, United States | Remote | ⚪ Not Mentioned | Oversee GPU cluster program management. | [Apply](None) |
 | 2026-12-16 | Senior Technical Program Manager, At-Scale GPU Clusters | NVIDIA | Oregon, United States | Remote | ⚪ Not Mentioned | Manage at-scale GPU cluster programs. | [Apply](None) |
+| 2026-12-19 | Sr Program Director, Data Center Program Management (Delivery) | Jacobs | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Data center program management and delivery oversight. | [Apply](None) |
+| 2026-12-19 | Technical Project Manager, Strategic Initiatives - Connected Trucks & SDV. | Daimler Truck North America | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Manage strategic initiatives for connected trucks. | [Apply](None) |
+| 2026-12-19 | Supply Chain Program Manager (BOM) | Applicantz | Tualatin, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Oversee supply chain management and BOM processes. | [Apply](None) |
+| 2026-12-19 | IFS Cloud Consultant, Manager | PwC | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Consulting on IFS Cloud solutions and implementations. | [Apply](None) |
+| 2026-12-19 | IFS Cloud Lead, Senior Manager | PwC | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Lead IFS Cloud projects and team management. | [Apply](None) |
