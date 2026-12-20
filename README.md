@@ -157,3 +157,5 @@
 | 2026-12-19 | Supply Chain Program Manager (BOM) | Applicantz | Tualatin, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Oversee supply chain management and BOM processes. | [Apply](None) |
 | 2026-12-19 | IFS Cloud Consultant, Manager | PwC | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Consulting on IFS Cloud solutions and implementations. | [Apply](None) |
 | 2026-12-19 | IFS Cloud Lead, Senior Manager | PwC | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Lead IFS Cloud projects and team management. | [Apply](None) |
+| 2026-12-20 | Sr. Mgr, Package Engineering | Lam Research | Tualatin, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Focus on semiconductor packaging and engineering. | [Apply](None) |
+| 2026-12-20 | Senior Staff Program Manager (Electron Microscopy R&D) | Thermo Fisher Scientific | Hillsboro, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Lead R&D projects in electron microscopy. | [Apply](None) |
