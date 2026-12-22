@@ -1,5 +1,125 @@
 [
   {
+    "role": "Technical Program Manager",
+    "company": "RQM+",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Focus on technical program management in medical devices.",
+    "url": null,
+    "date_added": "2026-12-22"
+  },
+  {
+    "role": "Senior Technical Program Manager",
+    "company": "Haystack",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Lead technical programs in software development.",
+    "url": null,
+    "date_added": "2026-12-22"
+  },
+  {
+    "role": "Senior Technical Program Manager",
+    "company": "Oracle",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Manage technical programs in cloud solutions.",
+    "url": null,
+    "date_added": "2026-12-22"
+  },
+  {
+    "role": "Staff Technical Program Manager, Data - Fanatics Core",
+    "company": "Fanatics",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Oversee data-driven technical programs.",
+    "url": null,
+    "date_added": "2026-12-22"
+  },
+  {
+    "role": "Technical Program Manager, Data Center Infrastructure Delivery",
+    "company": "GMI Cloud",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Focus on data center infrastructure projects.",
+    "url": null,
+    "date_added": "2026-12-22"
+  },
+  {
+    "role": "Technical Program Manager, Business Systems",
+    "company": "TalentHop",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Manage business systems technical programs.",
+    "url": null,
+    "date_added": "2026-12-22"
+  },
+  {
+    "role": "Sr. Technical Program Manager",
+    "company": "Avalara",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Lead technical programs in tax compliance software.",
+    "url": null,
+    "date_added": "2026-12-22"
+  },
+  {
+    "role": "Technical Program Manager",
+    "company": "Runpod",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Manage technical programs in cloud computing.",
+    "url": null,
+    "date_added": "2026-12-22"
+  },
+  {
+    "role": "Technical Program Manager",
+    "company": "Remote Hunter",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Focus on remote technical program management.",
+    "url": null,
+    "date_added": "2026-12-22"
+  },
+  {
+    "role": "Technical Program Manager 6 - Commerce Engineering",
+    "company": "TalentHop",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Lead commerce engineering technical programs.",
+    "url": null,
+    "date_added": "2026-12-22"
+  },
+  {
+    "role": "Senior Technical Program Manager - Cloud Security & Infrastructure (Hybrid or Remote)",
+    "company": "Redfin",
+    "location": "Seattle, WA",
+    "work_mode": "Hybrid/On-site (Portland)",
+    "visa_status": "Not Mentioned",
+    "summary": "Manage cloud security and infrastructure programs.",
+    "url": null,
+    "date_added": "2026-12-22"
+  },
+  {
+    "role": "Lead Principal Technical Program Manager (Agile Methodologies, Cloud Engineering)",
+    "company": "Archer",
+    "location": "United States",
+    "work_mode": "Remote",
+    "visa_status": "Not Mentioned",
+    "summary": "Lead agile cloud engineering programs.",
+    "url": null,
+    "date_added": "2026-12-22"
+  },
+  {
     "role": "Sr. Mgr, Package Engineering",
     "company": "Lam Research",
     "location": "Tualatin, OR",

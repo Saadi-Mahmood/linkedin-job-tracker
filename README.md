@@ -159,3 +159,15 @@
 | 2026-12-19 | IFS Cloud Lead, Senior Manager | PwC | Portland, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Lead IFS Cloud projects and team management. | [Apply](None) |
 | 2026-12-20 | Sr. Mgr, Package Engineering | Lam Research | Tualatin, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Focus on semiconductor packaging and engineering. | [Apply](None) |
 | 2026-12-20 | Senior Staff Program Manager (Electron Microscopy R&D) | Thermo Fisher Scientific | Hillsboro, OR | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Lead R&D projects in electron microscopy. | [Apply](None) |
+| 2026-12-22 | Technical Program Manager | RQM+ | United States | Remote | ⚪ Not Mentioned | Focus on technical program management in medical devices. | [Apply](None) |
+| 2026-12-22 | Senior Technical Program Manager | Haystack | United States | Remote | ⚪ Not Mentioned | Lead technical programs in software development. | [Apply](None) |
+| 2026-12-22 | Senior Technical Program Manager | Oracle | United States | Remote | ⚪ Not Mentioned | Manage technical programs in cloud solutions. | [Apply](None) |
+| 2026-12-22 | Staff Technical Program Manager, Data - Fanatics Core | Fanatics | United States | Remote | ⚪ Not Mentioned | Oversee data-driven technical programs. | [Apply](None) |
+| 2026-12-22 | Technical Program Manager, Data Center Infrastructure Delivery | GMI Cloud | United States | Remote | ⚪ Not Mentioned | Focus on data center infrastructure projects. | [Apply](None) |
+| 2026-12-22 | Technical Program Manager, Business Systems | TalentHop | United States | Remote | ⚪ Not Mentioned | Manage business systems technical programs. | [Apply](None) |
+| 2026-12-22 | Sr. Technical Program Manager | Avalara | United States | Remote | ⚪ Not Mentioned | Lead technical programs in tax compliance software. | [Apply](None) |
+| 2026-12-22 | Technical Program Manager | Runpod | United States | Remote | ⚪ Not Mentioned | Manage technical programs in cloud computing. | [Apply](None) |
+| 2026-12-22 | Technical Program Manager | Remote Hunter | United States | Remote | ⚪ Not Mentioned | Focus on remote technical program management. | [Apply](None) |
+| 2026-12-22 | Technical Program Manager 6 - Commerce Engineering | TalentHop | United States | Remote | ⚪ Not Mentioned | Lead commerce engineering technical programs. | [Apply](None) |
+| 2026-12-22 | Senior Technical Program Manager - Cloud Security & Infrastructure (Hybrid or Remote) | Redfin | Seattle, WA | Hybrid/On-site (Portland) | ⚪ Not Mentioned | Manage cloud security and infrastructure programs. | [Apply](None) |
+| 2026-12-22 | Lead Principal Technical Program Manager (Agile Methodologies, Cloud Engineering) | Archer | United States | Remote | ⚪ Not Mentioned | Lead agile cloud engineering programs. | [Apply](None) |
